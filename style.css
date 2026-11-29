@@ -85,3 +85,52 @@ html.nf-in-r body>main,html.nf-in-r body>footer{animation:nfInR .3s cubic-bezier
 html.nf-out-l body>main,html.nf-out-l body>footer{animation:nfOutL .17s ease-in forwards!important}
 html.nf-out-r body>main,html.nf-out-r body>footer{animation:nfOutR .17s ease-in forwards!important}
 @media(prefers-reduced-motion:reduce){html[class*="nf-in-"] body>main,html[class*="nf-in-"] body>footer,html[class*="nf-out-"] body>main,html[class*="nf-out-"] body>footer{animation:none!important}}
+
+
+
+/* ===== Hero v4: soft transparent art, title inside the art, no panel ===== */
+:root{--ah:calc(var(--aw) * 1042 / 1509)}
+html body .hero:before{background:url(hero-bg4.webp) center top/100% 100% no-repeat!important}
+html body #p-home .hero{padding-top:calc(var(--navh) + var(--ah) + 16px)!important;min-height:0!important;padding-bottom:34px!important}
+html body #p-home .hero-inner{position:relative;text-align:left!important}
+html body #p-home .hero-inner:before{display:none!important}
+html body #p-home .hero h1,html[lang=bn] body #p-home .hero h1{position:absolute!important;left:0!important;top:calc(var(--ah) * -.445 - 16px)!important;width:40vw!important;max-width:40vw!important;margin:0!important;font-size:min(5.4vw,24px)!important;line-height:1.2!important;z-index:2}
+html[lang=bn] body #p-home .hero h1{font-size:min(5.8vw,25px)!important}
+html body #p-home .hero .badge{position:static!important;order:-1;align-self:flex-start;margin:6px 0 14px!important;max-width:100%!important;font-size:13px!important;padding:7px 14px!important;border-radius:999px!important}
+html body #p-home .hero p,html body #p-home .hero .actions{max-width:100%!important}
+@media(min-width:900px){
+html body #p-home .hero{padding-top:calc(var(--navh) + var(--ah) * .56)!important;min-height:calc(var(--navh) + var(--ah) * 1.02)!important}
+html body #p-home .hero-inner{max-width:none!important;width:100%!important;margin:0!important;padding-left:6.5vw!important;padding-right:0!important}
+html body #p-home .hero h1,html[lang=bn] body #p-home .hero h1{position:static!important;width:auto!important;max-width:38vw!important;font-size:clamp(34px,3.6vw,54px)!important;line-height:1.15!important}
+html body #p-home .hero .badge{order:9;margin:20px 0 0!important}
+html body #p-home .hero p,html body #p-home .hero .actions{max-width:38vw!important}
+html body #p-home .hero .actions{justify-content:flex-start!important}
+}
+
+/* ===== Hero v5: 4-line English title, badge as gold line + small text ===== */
+html[lang=en] body #p-home .hero h1 .h1a,html[lang=en] body #p-home .hero h1 .h1e,html[lang=en] body #p-home .hero h1 .h1b,html[lang=en] body #p-home .hero h1 .h1c{display:block!important;white-space:nowrap}
+html[lang=en] body #p-home .hero h1{font-size:min(6.4vw,26px)!important;line-height:1.2!important}
+html[lang=en] body #p-home .hero h1 span.h1a,html[lang=en] body #p-home .hero h1 span.h1c{font-size:1em!important;line-height:1.2!important}
+html[lang=en] body #p-home .hero h1 span.h1e{font-size:.7em!important;line-height:1.3!important;color:inherit}
+html[lang=en] body #p-home .hero h1 span.h1b{font-size:.66em!important;line-height:1.3!important;color:inherit}
+html body #p-home .hero .badge,html body #p-home .hero-copy>.badge{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;display:inline-flex!important;align-items:center;gap:10px;font-size:13px!important;font-weight:700!important;letter-spacing:.02em;color:#223f7a!important;margin:12px 0 14px!important}
+html body #p-home .hero .badge:before{content:"";display:block;flex:none;width:28px;height:2px;border-radius:2px;background:linear-gradient(90deg,#c9a24d,#ecd391)}
+html body #p-home .hero .badge:after{display:none!important}
+@media(min-width:900px){
+html[lang=en] body #p-home .hero h1 span.h1e{font-size:.78em!important}
+html[lang=en] body #p-home .hero h1 span.h1b{font-size:.72em!important}
+html body #p-home .hero .badge{margin:22px 0 0!important}
+}
+
+/* ===== Hero v6: equal-size English lines, badge aligned with title, no gold bar ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html body #p-home .hero h1:before{display:none!important}
+html[lang=en] body #p-home .hero h1{font-size:min(4.4vw,26px)!important;line-height:1.28!important}
+html[lang=en] body #p-home .hero h1 span.h1a,html[lang=en] body #p-home .hero h1 span.h1e,html[lang=en] body #p-home .hero h1 span.h1b,html[lang=en] body #p-home .hero h1 span.h1c{font-size:1em!important;line-height:1.28!important}
+html[lang=bn] body #p-home .hero h1 span.h1a{font-size:.72em!important}
+html body #p-home .hero .badge:before{display:none!important}
+html body #p-home .hero .badge{gap:0!important;margin:10px 0 14px!important}
+@media(min-width:900px){
+html[lang=en] body #p-home .hero h1{font-size:clamp(34px,3.6vw,54px)!important}
+html body #p-home .hero .badge{margin:22px 0 0!important}
+}
