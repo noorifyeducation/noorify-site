@@ -90,7 +90,7 @@ html.nf-out-r body>main,html.nf-out-r body>footer{animation:nfOutR .17s ease-in 
 
 /* ===== Hero v4: soft transparent art, title inside the art, no panel ===== */
 :root{--ah:calc(var(--aw) * 1042 / 1509)}
-html body .hero:before{background:url(hero-bg4.webp) center top/100% 100% no-repeat!important}
+html body .hero:before{background:url(hero-bg5.webp) center top/100% 100% no-repeat!important}
 html body #p-home .hero{padding-top:calc(var(--navh) + var(--ah) + 16px)!important;min-height:0!important;padding-bottom:34px!important}
 html body #p-home .hero-inner{position:relative;text-align:left!important}
 html body #p-home .hero-inner:before{display:none!important}
@@ -134,3 +134,58 @@ html body #p-home .hero .badge{gap:0!important;margin:10px 0 14px!important}
 html[lang=en] body #p-home .hero h1{font-size:clamp(34px,3.6vw,54px)!important}
 html body #p-home .hero .badge{margin:22px 0 0!important}
 }
+
+/* ===== Hero v7: larger title, balanced gaps (phones, tablets, laptops), clearer gold ===== */
+html[lang=en] body #p-home .hero h1{font-size:min(5.4vw,44px)!important}
+html[lang=bn] body #p-home .hero h1{font-size:min(6.4vw,52px)!important}
+html body #p-home .hero h1 span.h1c{background-image:linear-gradient(100deg,#8f6410,#b5801c,#d6ad48 44%,#b5801c 62%,#8f6410)!important}
+html body #p-home .hero h1 span.h1b span.gw{background-image:linear-gradient(100deg,#8f6410,#b5801c,#d6ad48 44%,#b5801c 62%,#8f6410)!important}
+@media(min-width:900px){
+html body #p-home .hero-inner{margin-left:-6vw!important;padding-left:6.5vw!important;padding-right:0!important;max-width:none!important;width:auto!important}
+html[lang=en] body #p-home .hero h1{font-size:min(5vw,100px)!important;max-width:none!important;margin-bottom:.3em!important}
+html[lang=bn] body #p-home .hero h1{font-size:min(6vw,112px)!important;max-width:none!important;margin-bottom:.3em!important}
+html body #p-home .hero p,html body #p-home .hero .actions{max-width:33vw!important}
+}
+
+/* ===== Hero v8: equal line spacing, badge in a light frame just above the description (phone + laptop) ===== */
+html[lang=en] body #p-home .hero h1{--P:calc(min(5.4vw,44px) * 1.34)}
+html[lang=bn] body #p-home .hero h1{--P:calc(min(6.4vw,52px) * 1.37)}
+html body #p-home .hero h1{order:-2!important;position:relative!important;z-index:2;left:auto!important;top:auto!important;width:auto!important;max-width:none!important;margin:calc(var(--ah) * -.445 - 16px) 0 0!important}
+html body #p-home .hero h1 span.h1a,html body #p-home .hero h1 span.h1e,html body #p-home .hero h1 span.h1b{margin:0!important;padding:0!important;line-height:var(--P)!important}
+html body #p-home .hero h1 span.h1c{margin:calc(-.12em) 0 calc(-.18em)!important;padding:.12em 0 .18em!important;line-height:var(--P)!important}
+html body #p-home .hero .badge,html body #p-home .hero-copy>.badge{order:-1!important;display:inline-flex!important;align-items:center;width:fit-content!important;max-width:100%!important;position:static!important;margin:5.6vw 0 10px!important;padding:7px 15px!important;border-radius:999px!important;background:linear-gradient(180deg,#ffffffb8,#eaf2fbc4)!important;border:1px solid #d3e0f0!important;box-shadow:0 8px 18px -14px #0b2a5b66!important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);font-size:13px!important;font-weight:700!important;line-height:1.35!important;letter-spacing:.02em;color:#223f7a!important}
+html body #p-home .hero p{margin-top:0!important}
+@media(min-width:900px){
+html[lang=en] body #p-home .hero h1{--P:calc(min(5vw,100px) * 1.34)}
+html[lang=bn] body #p-home .hero h1{--P:calc(min(6vw,112px) * 1.37)}
+html body #p-home .hero h1{margin:0!important}
+html[lang=en] body #p-home .hero .badge{margin:min(2.1vw,42px) 0 12px!important}
+html[lang=bn] body #p-home .hero .badge{margin:min(2.5vw,50px) 0 12px!important}
+html body #p-home .hero .badge{font-size:14px!important;padding:8px 18px!important}
+}
+
+/* hero text stays hidden until fonts + sizes are final, so nothing jumps */
+html:not(.nf-ready) #p-home .hero-copy{visibility:hidden}
+/* smart badge card */
+html body #p-home .hero .badge,html body #p-home .hero-copy>.badge{
+ background:linear-gradient(180deg,#fff,#eff5fc)!important;
+ border:1px solid #e3d5ab!important;
+ box-shadow:0 8px 18px -12px #0b2a5b59,inset 0 1px 0 #fff!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ display:inline-flex!important;align-items:center!important;gap:9px!important;
+ padding:8px 18px 8px 14px!important;border-radius:999px!important;
+ font-size:14px!important;font-weight:600!important;letter-spacing:.01em!important;
+ color:#16336b!important;white-space:nowrap}
+html body #p-home .hero .badge:before{content:""!important;display:block!important;flex:none;width:7px;height:7px;border-radius:50%;
+ background:linear-gradient(135deg,#dcb961,#a87a1c);box-shadow:0 0 0 3px #c9a24d29}
+/* lighter English paragraph */
+html[lang=en] body #p-home .hero-copy>p>b{font-size:clamp(15px,4vw,17px)!important;line-height:1.7!important;color:#33466f!important}
+/* top bar: logo shrinks, buttons always stay visible */
+html body nav .logo{font-size:min(5.3vw,24px)!important;white-space:nowrap;min-width:0;flex:1 1 auto;overflow:hidden}
+html body nav .nr{flex:none!important;gap:6px!important}
+@media(max-width:1023.98px){
+ html body nav .share-btn,html body nav .menu-btn{width:40px!important;height:40px!important;min-width:0!important}
+ html body nav .lang{height:40px!important;padding:0 12px!important}
+}
+/* smaller WhatsApp button, closer to the edge */
+html body .fwa{width:50px!important;height:50px!important;right:12px!important}
