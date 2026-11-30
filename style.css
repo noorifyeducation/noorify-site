@@ -215,3 +215,13 @@ html body #p-home .hero .hero-top-fill{display:none!important}
 @media(max-width:1023.98px){
  html body nav{background:#fffbf2!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 }
+
+/* ===== v4: hero badge -> plain gold text (no card, no dot, no dashes) ===== */
+html body #p-home .hero .badge,html body #p-home .hero-copy>.badge{
+ background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ padding:0!important;color:#9a7019!important;font-size:13px!important;font-weight:700!important;line-height:1.5}
+html body #p-home .hero .badge:before,html body #p-home .hero .badge:after{display:none!important;content:none!important}
+html body #p-home .hero .badge span{color:inherit!important}
+html[lang=en] body #p-home .hero .badge{text-transform:uppercase;letter-spacing:.09em}
+html[lang=bn] body #p-home .hero .badge{letter-spacing:0;font-size:14px!important}
