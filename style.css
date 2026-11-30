@@ -189,3 +189,12 @@ html body nav .nr{flex:none!important;gap:6px!important}
 }
 /* smaller WhatsApp button, closer to the edge */
 html body .fwa{width:50px!important;height:50px!important;right:12px!important}
+
+/* ===== v2 tweaks: up-arrow aligned with WhatsApp, larger mobile hero headline ===== */
+/* up arrow: same size and same right edge as the WhatsApp button so their centres line up */
+html body #btt{right:12px!important;width:50px!important;height:50px!important}
+/* hero headline: larger on mobile so it fills the space beside the image */
+@media(max-width:1023.98px){
+ html[lang=bn] body #p-home .hero h1{font-size:27px!important}
+ html[lang=en] body #p-home .hero h1{font-size:22px!important}
+}
