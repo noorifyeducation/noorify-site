@@ -238,3 +238,9 @@ html body main .tile i{background:linear-gradient(160deg,#fffaf0,#e9f2ff)!import
 #pmHow span:nth-child(1){--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx=%2212%22 cy=%228%22 r=%223.500%22/%3E%3Cpath d=%22M5 20c0-4 3-6 7-6s7 2 7 6%22/%3E%3C/svg%3E")}
 #pmHow span:nth-child(2){--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%229%22/%3E%3Cpath d=%22M12 7v5l3.5 2%22/%3E%3C/svg%3E")}
 #pmHow span:nth-child(3){--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d=%22M4 19V5M4 19h16M7 15l4-4 3 3 5-6M15 8h4v4%22/%3E%3C/svg%3E")}
+
+/* === Icon tiles v2: navy tile + gold icon (stronger contrast) === */
+html body main .ico,html body .pm-box .ico,html body .pm-box #pmI,html body main .tile i{background:linear-gradient(145deg,#1a3f7a 0%,#0b2a5b 100%)!important;background-image:linear-gradient(145deg,#1a3f7a 0%,#0b2a5b 100%)!important;border:1px solid #c9a24d!important;color:#f0d98f!important;box-shadow:0 8px 18px -8px rgba(11,42,91,.65),inset 0 1px 0 rgba(255,255,255,.18)!important}
+html body main :is(.hc,.course,.stat) .ico::after{background:#f0d98f;box-shadow:0 0 0 2px #0b2a5b}
+.rs b{background:linear-gradient(145deg,#1a3f7a,#0b2a5b);border:1px solid #c9a24d;color:#f0d98f;box-shadow:0 6px 14px -8px rgba(11,42,91,.7)}
+.ico .ni,.tile i .ni,.rs b .ni{stroke-width:1.9}
