@@ -229,7 +229,6 @@ html[lang=bn] body #p-home .hero .badge{letter-spacing:0;font-size:14px!importan
 /* === Noorify custom icons (style C: glass tile) === */
 .ni{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
 html body main .ico,html body .pm-box .ico,html body .pm-box #pmI{position:relative;background:linear-gradient(160deg,#fffaf0,#e9f2ff)!important;background-image:linear-gradient(160deg,#fffaf0,#e9f2ff)!important;border:1px solid rgba(201,162,77,.6)!important;color:var(--ink,#0b2a5b)!important}
-html body main :is(.hc,.course,.stat) .ico::after{content:"";position:absolute;top:8px;right:8px;width:6px;height:6px;border-radius:50%;background:var(--gold,#c9a24d)}
 html body main .tile i{background:linear-gradient(160deg,#fffaf0,#e9f2ff)!important;background-image:linear-gradient(160deg,#fffaf0,#e9f2ff)!important;border:1px solid rgba(201,162,77,.55)!important;color:var(--ink,#0b2a5b)!important;font-size:24px}
 .rs b{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;font-size:25px;margin-bottom:4px;background:linear-gradient(160deg,#fffaf0,#e9f2ff);border:1px solid rgba(201,162,77,.55);color:var(--ink,#0b2a5b)}
 .btn .ni{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;margin-inline-end:.35em}
@@ -241,10 +240,13 @@ html body main .tile i{background:linear-gradient(160deg,#fffaf0,#e9f2ff)!import
 
 /* === Icon tiles v2: navy tile + gold icon (stronger contrast) === */
 html body main .ico,html body .pm-box .ico,html body .pm-box #pmI,html body main .tile i{background:linear-gradient(145deg,#1a3f7a 0%,#0b2a5b 100%)!important;background-image:linear-gradient(145deg,#1a3f7a 0%,#0b2a5b 100%)!important;border:1px solid #c9a24d!important;color:#f0d98f!important;box-shadow:0 8px 18px -8px rgba(11,42,91,.65),inset 0 1px 0 rgba(255,255,255,.18)!important}
-html body main :is(.hc,.course,.stat) .ico::after{background:#f0d98f;box-shadow:0 0 0 2px #0b2a5b}
 .rs b{background:linear-gradient(145deg,#1a3f7a,#0b2a5b);border:1px solid #c9a24d;color:#f0d98f;box-shadow:0 6px 14px -8px rgba(11,42,91,.7)}
 .ico .ni,.tile i .ni,.rs b .ni{stroke-width:1.9}
 
 /* === Calmer blue: deeper tile navy (cards use outlined gold buttons) === */
 html body main .ico,html body .pm-box .ico,html body .pm-box #pmI,html body main .tile i{background:linear-gradient(145deg,#173769 0%,#081f47 100%)!important;background-image:linear-gradient(145deg,#173769 0%,#081f47 100%)!important}
 .rs b{background:linear-gradient(145deg,#173769,#081f47)}
+
+/* === Roadmap step icons: force gold on navy (no override can turn them dark) === */
+html body main .rs b,html body main .rs.on b,html body main .rs:hover b{color:#f0d98f!important;background:linear-gradient(145deg,#173769,#081f47)!important;border:1px solid #c9a24d!important}
+html body main .rs b .ni,html body main .rs b .ni use{stroke:#f0d98f!important;color:#f0d98f!important}
