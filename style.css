@@ -198,3 +198,16 @@ html body #btt{right:12px!important;width:50px!important;height:50px!important}
  html[lang=bn] body #p-home .hero h1{font-size:27px!important}
  html[lang=en] body #p-home .hero h1{font-size:22px!important}
 }
+
+/* ===== v3: extend the hero image colours up to the very top of the screen =====
+   The hero image fades to transparent over its first ~30 rows, which showed as a pale cream band.
+   hero-top-strip.webp is a smoothed copy of the image's own top colours; it runs from the very top of
+   the screen down over the faded rows and then feathers out into the real image. */
+html body #p-home .hero .hero-top-fill{
+ position:absolute;left:0;right:0;top:0;margin:0 auto;
+ width:var(--aw);max-width:100%;
+ height:calc(var(--navh) + var(--ah) * .075);
+ background:url(hero-top-strip.webp) center top / 100% 100% no-repeat;
+ -webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - var(--ah) * .045),transparent 100%);
+ mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - var(--ah) * .045),transparent 100%);
+ pointer-events:none;z-index:0}
