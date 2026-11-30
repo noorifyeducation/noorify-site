@@ -244,3 +244,7 @@ html body main .ico,html body .pm-box .ico,html body .pm-box #pmI,html body main
 html body main :is(.hc,.course,.stat) .ico::after{background:#f0d98f;box-shadow:0 0 0 2px #0b2a5b}
 .rs b{background:linear-gradient(145deg,#1a3f7a,#0b2a5b);border:1px solid #c9a24d;color:#f0d98f;box-shadow:0 6px 14px -8px rgba(11,42,91,.7)}
 .ico .ni,.tile i .ni,.rs b .ni{stroke-width:1.9}
+
+/* === Calmer blue: deeper tile navy (cards use outlined gold buttons) === */
+html body main .ico,html body .pm-box .ico,html body .pm-box #pmI,html body main .tile i{background:linear-gradient(145deg,#173769 0%,#081f47 100%)!important;background-image:linear-gradient(145deg,#173769 0%,#081f47 100%)!important}
+.rs b{background:linear-gradient(145deg,#173769,#081f47)}
