@@ -200,14 +200,18 @@ html body #btt{right:12px!important;width:50px!important;height:50px!important}
 }
 
 /* ===== v3: extend the hero image colours up to the very top of the screen =====
-   The hero image fades to transparent over its first ~30 rows, which showed as a pale cream band.
-   hero-top-strip.webp is a smoothed copy of the image's own top colours; it runs from the very top of
-   the screen down over the faded rows and then feathers out into the real image. */
-html body #p-home .hero .hero-top-fill{
- position:absolute;left:0;right:0;top:0;margin:0 auto;
- width:var(--aw);max-width:100%;
- height:calc(var(--navh) + var(--ah) * .075);
- background:url(hero-top-strip.webp) center top / 100% 100% no-repeat;
- -webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - var(--ah) * .045),transparent 100%);
- mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - var(--ah) * .045),transparent 100%);
- pointer-events:none;z-index:0}
+   The hero image fades to transparent over its first ~30 rows (a pale cream band). Here the hero
+   background box is extended up to the top of the screen and a smoothed copy of the image's own top
+   colours (hero-top-strip.webp) is placed UNDER the image, so the blues run seamlessly to the edge
+   while the image itself (boy, cap, mosque) is drawn untouched on top. */
+html body #p-home .hero:before{
+ top:0!important;
+ height:calc(var(--navh) + var(--ah))!important;
+ background:url(hero-bg5.webp) center bottom / 100% var(--ah) no-repeat,
+            url(hero-top-strip.webp) center top / 100% calc(var(--navh) + var(--ah) * .035) no-repeat!important}
+html body #p-home .hero .hero-top-fill{display:none!important}
+
+/* phone/tablet: menu bar fully solid cream so the colours scrolling beneath never show through it */
+@media(max-width:1023.98px){
+ html body nav{background:#fffbf2!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+}
